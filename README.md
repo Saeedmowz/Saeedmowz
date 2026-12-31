@@ -1,19 +1,50 @@
-<h1 align="center">Hi 👋, I'm Saeed Mowzer</h1>
-<h3 align="center">A passionate cyber security student in Brisbane</h3>
 
-- 🔭 I’m currently working on [Argus](https://github.com/Saeedmowz/argus)
+# Saeed Mowzer | Cybersecurity
 
-- 🌱 I’m currently learning **Bachelor of Cybersecurity**
+**Cybersecurity Student · Security Developer · Brisbane, Australia**
 
-- 👨‍💻 All of my projects are available at [https://saeedmowz.github.io/](https://saeedmowz.github.io/)
+I'm Saeed Mowzer (Saeedmowz), a Bachelor of Cyber Security
+student at Griffith University with a Certificate IV in Cyber
+Security from TAFE Queensland.
 
-- 📫 How to reach me **saeedmowzer70@gmail.com**
+I'm passionate about threat detection, penetration testing,
+security automation and building practical cybersecurity tools.
 
-- ⚡ Fun fact **I love cats**
+## Featured Projects
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+| Project | Description |
+|---|---|
+| [BlackVeil](https://github.com/Saeedmowz/BlackVeil) | Cybersecurity dashboard and security visualisation |
+| [Argus](https://github.com/Saeedmowz/argus) | Cybersecurity tooling and security research |
+| [Sentinel](https://github.com/Saeedmowz/Sentinel) | Intrusion detection simulator with real-time monitoring |
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+## Technical Skills
+
+- Network Security & Intrusion Detection
+- Penetration Testing & Vulnerability Assessment
+- Security Automation & Python Development
+- Cloud Security & AWS
+- Network Traffic Analysis
+- SIEM & Security Monitoring
+
+## Technologies & Tools
+
+![Skills](https://skillicons.dev/icons?i=python,linux,kali,bash,aws,flask,mongodb,mysql,git,github,vscode)
+
+**Security tools:** Wireshark, Nmap, Burp Suite, Metasploit,
+Splunk, OWASP ZAP and Cisco Packet Tracer.
+
+## Education
+
+- Bachelor of Cyber Security — Griffith University
+- Certificate IV in Cyber Security — TAFE Queensland
+
+## Connect With Me
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-000000?style=for-the-badge&logo=github)](https://saeedmowz.github.io/)
+
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saeedmowzer70@gmail.com)
+
+Based in Brisbane, Queensland, Australia.
+
+Building practical security solutions, one project at a time.
